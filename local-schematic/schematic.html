@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Boucé</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+		<!-- GAME -->
+
+	<canvas id="gameCanvas" width="600px" height="800px"></canvas>
+
+
+		<!-- MAIN MENU -->
+
+	<section class="contentSection" id="mainMenu">
+		<h1>SCHEMATIC</h1>
+		<button id="startButton">Start game</button>
+		<section id="buttonSection">
+
+			<button id="difEasy">Easy</button>
+
+			<button id="difMedium">Medium</button>
+
+			<button id="difHard">Hard</button>
+
+			<button id="difBrick">Brick</button>
+
+			<button id="difMoon">Moon</button>
+
+			<button id="difLine">1D</button>
+
+			<button id="difAntigrav">AntiGrav</button>
+
+			<button id="difPinpoint">Pinpoint</button>
+
+			<button id="difZigZag">ZigZag</button>
+
+		</section>
+
+		<section>
+			<p>Designed for full screen on a MacBook Air. <br> Please find and click the fullscreen button on this page. <br> You'll find it, I believe in you! <br> Don't give up! <br> Seriously, this entire page looks really bad when not in fullscreen</p>
+		</section>
+	</section>
+
+
+		<!-- DEATH SCREEN -->
+
+	<section class="contentSection" id="deathScreen">
+		<h1>YOU DIED</h1>
+		<button id="restartButton">Try again</button>
+		<button id="menuButton">Return to menu</button>
+	</section>
+
+
+
+	<section id="backgroundData">
+		<p id="selectedMode">Medium</p>
+		<p id="timerCaption">Time</p>
+		<span id="timer">00:00:00</span>
+		<img id="backgroundImage" src="./assets/backgroundImage.png">
+		<button id="fullscreenButton">Fullscreen <br> button</button>
+		<a id="unbrowser" href="../index.html"><button>Return to Unbrowser</button></a>
+	</section>
+
+		<!-- TIMER -->
+<!-- 	<p id="selectedMode">Medium</p>
+	<p id="timerCaption">Time</p>
+	<span id="timer">00:00:00</span> -->
+
+
+		<!-- UNIMPORTANT -->
+<!-- 	<img id="backgroundImage" src="./assets/backgroundImage.png">
+	<button id="fullscreenButton">Fullscreen <br> button</button> -->
+	<audio id="audioPlay"><source src="./assets/boom.mp3" type=""></audio>
+	<audio id="deathPlay"><source src="./assets/wooz.mp3" type=""></audio>
+	<script src="script.js"></script>
+	<script src="screen.js"></script>
+</body>
+</html>
