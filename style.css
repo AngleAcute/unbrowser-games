@@ -16,8 +16,9 @@ body {
 			list-style: none;
 			display: flex;
 			justify-content: space-around;
+			justify-self: center;
 			width: 750px;
-			padding-right: 180px;
+			padding-right: 120px;
 			margin-top: 60px;
 			> li{
 				> a{
@@ -44,6 +45,13 @@ body {
 			font-size: 140px;
 			font-weight: normal;
 			text-align:center;
+			margin-bottom: 0;
+		}
+		> h2{
+			margin: 0;
+			font-size: 60px;
+			font-weight: lighter;
+			text-align: center;
 		}
 	}
 }

@@ -21,7 +21,8 @@ welcomeMessages = [
 	"Music is cool",
 	"*dies of cringe*",
 	"Am I still alive?",
-	"How's the weather?"
+	"How's the weather?",
+	"Add more welcome messages if you contribute!"
 ];
 
 const randomMessage = Math.floor(Math.random() * welcomeMessages.length);
