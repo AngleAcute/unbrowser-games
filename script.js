@@ -22,7 +22,26 @@ welcomeMessages = [
 	"*dies of cringe*",
 	"Am I still alive?",
 	"How's the weather?",
-	"Add more welcome messages if you contribute!"
+	"Add more welcome messages if you contribute!",
+	"This website is a psyop",
+	"Deja vu",
+	"MAKE MONEY FAZT!!!",
+	"La vida loca",
+	"Cables and charging blocks a phone from dying",
+	"peepee",
+	"Imagine not knowing this is randomized lol",
+	"MOORE WELCOME MESSAGES!! MOOOOREE!!!",
+	"MID-range gun does not mean it's bad, just FYI",
+	"Why the hell are pizzas called pies",
+	"I'm going to buy so many clothes",
+	"I'll be rich by next midnight",
+	"Never get out of the boat, you're god damn right",
+	"Hey apple! Apple! Hey apple!",
+	"Round two babez",
+	"I am very humble actually",
+	"Damn pigs always looking into my illegal transfers",
+	"I'm not obtuse at all, I'm actually very acute",
+	"Banana man on the white hot sand"
 ];
 
 const randomMessage = Math.floor(Math.random() * welcomeMessages.length);
