@@ -1,8 +1,10 @@
 welcomeMessages = [
 	"Human slop perfected",
 	"The bestest games",
-	"What can I say, I guess I'm just awesome",
-	"When the fajitas come out *SIZZLING*",
+	"This website is awesome sauce",
+	"This website is cool beans",
+	"A hotdog is a sandwich",
+	"Water is wet",
 	"Who are you?",
 	"Unbrowser? More like uncool >:)",
 	"Wassup fam",
@@ -41,8 +43,18 @@ welcomeMessages = [
 	"I am very humble actually",
 	"Damn pigs always looking into my illegal transfers",
 	"I'm not obtuse at all, I'm actually very acute",
-	"Banana man on the white hot sand"
+	"Banana man on the white hot sand",
+	"We keep winning",
+	"Protect the dolls!",
+	"How about blowing up mars?",
+	"Have we considered extinction?",
+	"The _______ situation is ______",
+	"Ya like jazz?",
+	"This website furthers my politican agenda",
+	"Unbrowser 2 Electric Boogaloo"
 ];
+
+welcomeMessages.push("Right now there are " + welcomeMessages.length + " welcome messages!");
 
 const randomMessage = Math.floor(Math.random() * welcomeMessages.length);
 
