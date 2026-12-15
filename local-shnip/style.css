@@ -32,6 +32,21 @@ body{
 				> img{
 					width: 170px;
 					transform-origin: 10% center;
+					transition: transform 0.3s cubic-bezier(.175, .885, .32, 1.275);
+				}
+				> div{
+					position: absolute;
+					margin-top: -300px;
+					padding-left: 14px;
+					> .sideGaugeNumber{
+						position: absolute;
+						height: 300px;
+						font-size: 35px;
+						transform: rotate(calc(var(--i) * 45deg));
+						> span{
+							transform: rotate(calc(var(--i) * -45deg));
+						}
+					}
 				}
 			}
 
